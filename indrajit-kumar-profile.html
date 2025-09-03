@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Indrajit Kumar - Professional & Cricket Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f6f8fa; }
+    .container { max-width: 700px; margin: 40px auto; background: #fff; padding: 32px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);}
+    h1 { margin-top: 0; }
+    .profile-pic { width: 120px; border-radius: 50%; box-shadow: 0 1px 3px rgba(0,0,0,0.07);}
+    .badge { background: #e1ecf4; color: #39739d; padding: 4px 12px; border-radius: 12px; font-size: 13px; display: inline-block; margin-right: 8px;}
+    .tab-bar { display: flex; margin-top: 32px; border-bottom: 1px solid #e0e0e0; }
+    .tab { flex: 1; text-align: center; padding: 12px 0; cursor: pointer; font-weight: bold; color: #39739d; background: #e1ecf4; border-radius: 12px 12px 0 0; margin-right: 4px;}
+    .tab.active { background: #fff; border-bottom: 3px solid #0a66c2; color: #0a66c2;}
+    .tab-content { display: none; margin-top: 24px;}
+    .tab-content.active { display: block;}
+    .linkedin-link { display: inline-block; margin-top: 16px; color: #0a66c2; text-decoration: none; font-weight: bold;}
+    .cricket-badge { background: #ffe082; color: #6d4c41; padding: 4px 12px; border-radius: 12px; font-size: 13px; display: inline-block; margin-right: 8px;}
+    .highlight { font-weight: bold; color: #1b5e20; }
+    ul { margin: 12px 0; padding-left: 20px; }
+    .gallery { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px;}
+    .gallery img { max-width: 160px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.07);}
+    .video-section { margin: 24px 0; }
+    @media (max-width: 600px) {
+      .container { padding: 12px; }
+      .profile-pic { width: 80px; }
+      .tab { font-size: 14px; padding: 8px 0;}
+      .gallery img { max-width: 100px; }
+    }
+  </style>
+  <script>
+    function showTab(tabIndex) {
+      const tabs = document.querySelectorAll('.tab');
+      const contents = document.querySelectorAll('.tab-content');
+      tabs.forEach((tab, i) => {
+        tab.classList.toggle('active', i === tabIndex);
+        contents[i].classList.toggle('active', i === tabIndex);
+      });
+    }
+    window.onload = function() { showTab(0); };
+  </script>
+</head>
+<body>
+  <div class="container">
+    <img src="https://media.licdn.com/dms/image/C4D03AQG3VgXgWvT6iQ/profile-displayphoto-shrink_800_800/0/1517292531962?e=2147483647&v=beta&t=Uo5HkKTwKz0yT8R1Pt3vTxjZrQ4D8kM4YJxjjmf7JRo" alt="Indrajit Kumar" class="profile-pic">
+    <h1>Indrajit Kumar</h1>
+    <div class="badge">SAP S/4HANA Solution Architect</div>
+    <div class="badge">Cricketer (Bihar & Jharkhand)</div>
+    <div class="tab-bar">
+      <div class="tab active" onclick="showTab(0)">Professional Career</div>
+      <div class="tab" onclick="showTab(1)">Cricket Career</div>
+      <div class="tab" onclick="showTab(2)">Gallery & Highlights</div>
+    </div>
+    <!-- Professional Career Tab -->
+    <div class="tab-content active">
+      <h2>Professional Career</h2>
+      <p>
+        Results-driven SAP S/4HANA Solution Architect with over 11 years of experience delivering successful enterprise solutions. Currently with <b>smartShift</b> in Bengaluru, India.<br>
+        Passionate about leveraging technology for business transformation.
+      </p>
+      <ul>
+        <li><b>Current Role:</b> SAP S/4HANA Solution Architect</li>
+        <li><b>Experience:</b> 11.8+ years</li>
+        <li><b>Education:</b> Birla Institute of Technology, Mesra</li>
+        <li><b>Location:</b> Bengaluru, India</li>
+      </ul>
+      <h3>Skills & Highlights</h3>
+      <ul>
+        <li>SAP S/4HANA Architecture & Implementation</li>
+        <li>Enterprise Solution Delivery</li>
+        <li>Business Process Transformation</li>
+        <li>Team Leadership & Project Management</li>
+      </ul>
+      <a href="https://www.linkedin.com/in/indrajit-kumar-9071aa50?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="linkedin-link" target="_blank">View LinkedIn Profile</a>
+    </div>
+    <!-- Cricket Career Tab -->
+    <div class="tab-content">
+      <h2>Cricket Career</h2>
+      <div class="cricket-badge">Right-handed Opening Batsman</div>
+      <div class="cricket-badge">Right-arm Medium Pace Bowler</div>
+      <ul>
+        <li>Played for <span class="highlight">Jharkhand</span> and <span class="highlight">Bihar</span> state cricket teams in various age groups.</li>
+        <li>Represented the <span class="highlight">Senior Bihar team in Ranji Trophy</span>.</li>
+        <li class="highlight">Made history by scoring the first double century for Bihar in Ranji Trophy after the separation of Bihar and Jharkhand.</li>
+      </ul>
+      <h3>Career Stats</h3>
+      <ul>
+        <li>First-class matches: <a href="https://www.espncricinfo.com/cricketers/indrajit-kumar-1163681" target="_blank">See ESPNcricinfo Profile</a></li>
+        <li>Runs, average, centuries: See ESPNcricinfo profile</li>
+        <li>Bowling stats: See ESPNcricinfo profile</li>
+      </ul>
+      <h3>Achievements</h3>
+      <ul>
+        <li>First double century for Bihar in Ranji Trophy (post-state division)</li>
+        <li>Consistent performer for both Jharkhand and Bihar across age groups</li>
+      </ul>
+    </div>
+    <!-- Gallery & Highlights Tab -->
+    <div class="tab-content">
+      <h2>Gallery & Highlights</h2>
+      <div class="gallery">
+        <!-- Your uploaded photo -->
+        <img src="YOUR_UPLOADED_IMAGE_PATH_OR_URL_HERE" alt="Indrajit Kumar Photo">
+        <!-- Existing LinkedIn photo -->
+        <img src="https://media.licdn.com/dms/image/C4D03AQG3VgXgWvT6iQ/profile-displayphoto-shrink_800_800/0/1517292531962?e=2147483647&v=beta&t=Uo5HkKTwKz0yT8R1Pt3vTxjZrQ4D8kM4YJxjjmf7JRo" alt="Indrajit Kumar LinkedIn">
+      </div>
+      <div class="video-section">
+        <h3>Cricket Videos & Highlights</h3>
+        <ul>
+          <li>
+            <a href="https://share.google/zZKCoLfKNyZ407MjR" target="_blank">Watch Cricket Highlights & Videos</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
